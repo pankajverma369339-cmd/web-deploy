@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SwiftMovers Delhi — Packers & Tempo Services</title>
+  <meta name="description" content="SwiftMovers Delhi — Trusted packers and tempo services in Delhi NCR. Transparent pricing, insured moves, quick quotes. Call 9315011392." />
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="logo">SM</div>
+        <div>
+          <div class="company">SwiftMovers Delhi</div>
+          <div class="tag">Packers & Tempo Services — Delhi NCR</div>
+        </div>
+      </div>
+
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#tempo">Tempo Services</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="call-btn" href="tel:+919315011392">Call Now</a>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile menu -->
+  <div id="mobileMenu" class="mobile-menu" aria-hidden="true">
+    <form id="mobileSearch" class="search-form" role="search">
+      <input id="searchInput" placeholder="Search area, e.g. Dwarka" aria-label="Search area">
+      <button type="submit">Go</button>
+    </form>
+
+    <nav class="mobile-nav" aria-label="Mobile navigation">
+      <a href="#home">Home</a>
+      <a href="#services">Residential</a>
+      <a href="#tempo">Tempo Services</a>
+      <a href="#packing">Packing</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a class="call-btn block" href="tel:+919315011392">Call Now</a>
+  </div>
+
+  <main id="home">
+    <section class="hero container">
+      <div class="hero-left">
+        <h1>SwiftMovers Delhi — Fast. Safe. Reliable.</h1>
+        <p class="lead">Trusted movers offering transparent pricing, insured moves, and 24/7 booking. Quick quotes — dependable service.</p>
+
+        <div class="cta">
+          <a class="btn primary" href="tel:+919315011392">Call Now</a>
+          <a class="btn" href="#quote">Get Quote</a>
+        </div>
+
+        <div class="features">
+          <div class="feature">
+            <strong>Transparent Pricing</strong>
+            <p>No hidden charges — pay for what you move.</p>
+          </div>
+          <div class="feature">
+            <strong>Fast Booking</strong>
+            <p>Book in minutes — 24/7 support.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <!-- Local uploaded image path: placed in project root for Netlify -->
+        <img id="heroImage" src="./Screenshot_20251124_114612_YouTube.jpg" alt="SwiftMovers truck">
+      </div>
+    </section>
+
+    <section id="services" class="container services">
+      <h2>Our Core Services</h2>
+      <div class="cards">
+        <article class="card" id="residential-card">
+          <h3>Residential Shifting</h3>
+          <p>Safe household packing, apartment shifting and insured moves.</p>
+          <a class="card-cta" href="#quote">Get Quote</a>
+        </article>
+
+        <article class="card" id="tempo-card">
+          <h3>Tempo Services</h3>
+          <p>Small loads, commercial goods and transport across India.</p>
+          <a class="card-cta" href="#quote">Get Quote</a>
+        </article>
+
+        <article class="card" id="packing-card">
+          <h3>Packing & Unpacking</h3>
+          <p>Professional packing using sturdy boxes, blankets and labels.</p>
+          <a class="card-cta" href="#quote">Get Quote</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="quote" class="container quote">
+      <h2>Get a Free, Instant Quote</h2>
+
+      <!-- Netlify form: name="quote" -> captured by Netlify Forms. Redirect to /thank-you -->
+      <form id="quoteForm" name="quote" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you">
+        <input type="hidden" name="form-name" value="quote" />
+        <input type="hidden" name="bot-field" />
+        <div class="grid">
+          <input name="name" placeholder="Your Name" required>
+          <input name="phone" placeholder="Phone" required>
+          <input name="email" placeholder="Email" type="email">
+          <input name="date" placeholder="Move Date" type="date">
+          <input name="from" placeholder="Moving From (Area)">
+          <input name="to" placeholder="Moving To (Area)">
+        </div>
+        <div class="form-actions">
+          <button class="btn primary" type="submit">Request Quote</button>
+          <button class="btn secondary" type="reset">Reset</button>
+        </div>
+      </form>
+    </section>
+
+    <section id="tempo" class="container tempo">
+      <h2>Tempo & Mini-Truck Services</h2>
+      <p>Perfect for small commercial loads and quick furniture moves. We also provide tempo and transport services across India.</p>
+    </section>
+
+    <section id="contact" class="container contact">
+      <h2>Contact Us</h2>
+      <p><strong>Address:</strong> Shop 12, Sector 6, Dwarka, New Delhi, Delhi 110075</p>
+      <p><strong>Phone:</strong> <a href="tel:+919315011392">+91 9315011392</a></p>
+      <p><strong>Email:</strong> <a href="mailto:pankaj.verma.369339@gmail.com">pankaj.verma.369339@gmail.com</a></p>
+
+      <div class="map">
+        <iframe title="office-map" src="https://www.google.com/maps?q=Shop+12+Sector+6+Dwarka+New+Delhi&output=embed" loading="lazy"></iframe>
+      </div>
+    </section>
+
+    <!-- Thank you section (shown after successful submit) -->
+    <section id="thankYou" style="display:none" class="container">
+      <h2>Thanks — we received your request</h2>
+      <p>We’ll call you shortly with the quote.</p>
+    </section>
+  </main>
+
+  <a class="whatsapp-fab" href="https://wa.me/919315011392?text=Hi%20SwiftMovers,%20I%20need%20a%20quote" target="_blank" rel="noreferrer" aria-label="WhatsApp Us">💬</a>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="company">SwiftMovers Delhi</div>
+        <div class="muted">Shop 12, Sector 6, Dwarka, New Delhi, Delhi 110075</div>
+      </div>
+      <div class="muted">Service Areas: Dwarka, Palam, Uttam Nagar, Janakpuri, Najafgarh</div>
+    </div>
+  </footer>
+
+</body>
+</html>
